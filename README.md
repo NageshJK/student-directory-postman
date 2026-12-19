@@ -6,7 +6,7 @@ A tiny full-stack app for learning **how a frontend talks to a backend** and
 - **backend/**: Python Flask REST API + SQLite (built-in `sqlite3` module)
 - **frontend/**: React app (Vite), plain CSS, `fetch` for API calls
 - **postman/**: a ready-made Postman collection with tests
-- **DEBUG_EXERCISES.md**: three bugs you can switch on for practice
+- **BUG_FIXES.md**: resolved issues and regression-test instructions
 
 ---
 
@@ -177,6 +177,7 @@ student-directory/
 ├── backend/
 │   ├── app.py              # Flask app: routes, validation, logging, CORS
 │   ├── db.py               # SQLite connection, table creation, sample data
+│   ├── test_app.py         # API regression tests
 │   ├── requirements.txt
 │   └── students.db         # created on first run (not in git)
 ├── frontend/
@@ -194,16 +195,15 @@ student-directory/
 │           └── StudentTable.jsx        # table + loading / empty / error states
 ├── postman/
 │   └── StudentDirectory.postman_collection.json
-├── DEBUG_EXERCISES.md
+├── BUG_FIXES.md
 └── README.md
 ```
 
 ---
 
-## Practice bugs
+## Regression checks
 
-See **DEBUG_EXERCISES.md**. Start the backend and/or frontend with `DEMO_BUGS=1` to switch on
-three deliberate bugs, then track them down with browser DevTools and Postman.
+See **BUG_FIXES.md** for the issues resolved and commands to run the regression tests.
 
 ---
 
